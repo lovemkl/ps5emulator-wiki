@@ -28,11 +28,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const image = `${siteUrl}/images/hero.webp`;
   return {
     metadataBase: new URL(siteUrl),
+    icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
+    manifest: "/site.webmanifest",
+    ...(locale !== "en" ? { robots: { index: false, follow: true } } : {}),
     title: { default: "PS5 Emulator for PC Wiki", template: "%s" },
     description: "Fan tracker for PS5 emulation on PC — Kyty PS5 and every real project, the compatible games list, PC requirements and safe download guidance.",
     openGraph: { type: "website", locale, url: siteUrl, siteName: "PS5 Emulator for PC Wiki", images: [{ url: image }] },
     twitter: { card: "summary_large_image", images: [image] },
-    alternates: { canonical: siteUrl, languages: { en: siteUrl, es: siteUrl + "/es", pt: siteUrl + "/pt", de: siteUrl + "/de", "x-default": siteUrl } },
+    alternates: { canonical: siteUrl, languages: { en: siteUrl, "x-default": siteUrl } },
   };
 }
 

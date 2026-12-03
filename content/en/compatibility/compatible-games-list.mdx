@@ -1,12 +1,25 @@
 export const metadata = {
-  title: "The PS5 Emulator Compatible Games List: What Really Runs",
-  description: "Which PS5 games actually run on a PS5 Emulator for PC — the live compatibility list with real hardware results, updated as progress lands.",
+  title: "PS5 Emulator Compatible Games: What Really Runs Today",
+  description: "Honest PS5 Emulator for PC compatibility status — how Playable, Runs, and Boots tiers work across Kyty, AnyPS5, and SharpEmu.",
   category: "compatibility",
   date: "2026-10-15",
-  badge: "Live List",
+  lastModified: "2026-12-03",
+  badge: "Status Guide",
 };
 
-The compatible games list is the scoreboard of PS5 emulation — the single page every searcher actually wants: what runs, how well, on what hardware. This is the live list. It tracks the state of PS5 Emulator for PC compatibility game by game, with the real-world results the community has demonstrated, and it is updated as emulator releases extend the playable frontier.
+The compatible games list is the scoreboard of PS5 emulation — the single page every searcher actually wants: what runs, how well, on what hardware. This guide explains the real-world compatibility tiers and current project status (updated December 3, 2026). It tracks the state of PS5 Emulator for PC compatibility game by game, with the real-world results the community has demonstrated, and it is updated as emulator releases extend the playable frontier.
+
+
+## Current PS5 Emulation Compatibility Snapshot (December 2026)
+
+| Project | Focus & Maturity | Typical Status Tier | Primary Bottleneck |
+|---|---|---|---|
+| [Kyty PS5](/emulators/kyty-ps5) | Open-source PS4/PS5 experimental emulator | Boots (select homebrew & early titles) | GPU shader translation & system calls |
+| [AnyPS5](/emulators/anyps5-github) | Experimental PS5 compatibility research | Boots (limited test cases) | Missing kernel modules & memory mapping |
+| [SharpEmu](/emulators/anyps5-and-sharpemu) | C#/.NET experimental architecture study | Early Boots / Research | Incomplete graphics & audio pipeline |
+| Commercial AAA PS5 Exclusives | Launch-era & modern AAA (e.g. [GTA 6](/compatibility/ps5-emulator-gta-6)) | Not Playable | Requires mature hypervisor & Vulkan pipeline |
+
+*Last verified: December 3, 2026. For hardware baselines before testing any open-source build, see our [PC Requirements Guide](/compatibility/pc-requirements) and [Safe Download Guide](/tips/safe-download-guide).*
 
 ## How to Read This List
 
@@ -30,7 +43,7 @@ Below the runs tier sits the boots tier — titles that start, reach gameplay, a
 
 ## Checking Your Game
 
-Three steps, in order: search this page's table for the title (statuses current as of the date shown); if unlisted, check the emulator project's own compatibility tracker — community results there appear before they consolidate here; if absent from both, the game is untested or below boots, and the answer is "not yet, watch the list." One caution in the strongest terms: fake emulator sites publish fake compatibility lists promising everything playable — a complete-looking list of every popular PS5 game running perfectly is the scam signature, not the scene's reality. The real list looks like progress; the fake list looks like magic.
+Three steps, in order: check the status tier summary below for the title (statuses current as of the date shown); if unlisted, check the emulator project's own compatibility tracker — community results there appear before they consolidate here; if absent from both, the game is untested or below boots, and the answer is "not yet, watch the list." One caution in the strongest terms: fake emulator sites publish fake compatibility lists promising everything playable — a complete-looking list of every popular PS5 game running perfectly is the scam signature, not the scene's reality. The real list looks like progress; the fake list looks like magic.
 
 ## FAQ
 
