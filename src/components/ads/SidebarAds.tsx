@@ -1,5 +1,7 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
 import { AdBannerFrame } from "./AdBannerFrame";
 
 /**
@@ -7,6 +9,15 @@ import { AdBannerFrame } from "./AdBannerFrame";
  * 左 160×600 全高 + 右 160×300 半高；fixed 定位贴内容区两侧空白；hidden xl:block 只大屏。
  */
 export function SidebarAds() {
+  const [desktop, setDesktop] = useState(false);
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 1280px)");
+    const update = () => setDesktop(media.matches);
+    update(); media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
+  if (!desktop) return null;
+
   const KEY_LEFT = process.env.NEXT_PUBLIC_AD_SIDEBAR_160X600 || "";
   const KEY_RIGHT = process.env.NEXT_PUBLIC_AD_SIDEBAR_160X300 || "";
 

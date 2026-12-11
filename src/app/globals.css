@@ -146,3 +146,9 @@ header {
 .prose th, .prose td {
   border: 1px solid hsl(216 22% 26% / 0.4);
 }
+
+/* Keep wide article content scrollable within the mobile grid track. */
+article { min-width: 0; overflow-wrap: anywhere; }
+article pre, article table { display: block; max-width: 100%; overflow-x: auto; }
+article img, article video { max-width: 100%; height: auto; }
+article nav > span { min-width: 0; flex-wrap: wrap; }
